@@ -1,8 +1,5 @@
 ## Olá! Me chamo Leonardo e este é meu perfil do GitHub! Prazer em conhece-lô (á) :) 
 
-- 💻 Hoje eu trabalho com desenvolvimento web utilizando Golang
-- 📚 E também estou focando meus estudos em Golang rs
-
 Contato:
 leoocosta1209@gmail.com
 (19) 99658-5236
